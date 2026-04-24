@@ -202,7 +202,6 @@ public class LayoutShowcase extends JFrame implements ActionListener {
         buttonPanel.setBackground(BG_COLOR);
         buttonPanel.setBorder(BorderFactory.createEmptyBorder(15, 0, 5, 0));
         
-        // BUTTON 1 - WARNA ORANGE
         switchToPanelAButton = new JButton("SHOW PANEL A | BORDERLAYOUT");
         switchToPanelAButton.setBackground(ORANGE_COLOR);
         switchToPanelAButton.setForeground(Color.WHITE);
@@ -213,7 +212,6 @@ public class LayoutShowcase extends JFrame implements ActionListener {
         switchToPanelAButton.setPreferredSize(new Dimension(290, 40));
         switchToPanelAButton.addActionListener(this);
         
-        // BUTTON 2 - WARNA BIRU
         switchToPanelBButton = new JButton("SHOW PANEL B | GRIDLAYOUT");
         switchToPanelBButton.setBackground(PRIMARY_COLOR);
         switchToPanelBButton.setForeground(Color.WHITE);
